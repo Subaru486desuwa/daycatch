@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh-Hans</string>
+	<key>CFBundleDisplayName</key>
+	<string>Daycatch</string>
+	<key>CFBundleExecutable</key>
+	<string>Daycatch</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.subaru486desuwa.daycatch</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Daycatch</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Daycatch 会把你确认过的日程写入「日历」。你撤销时，会删除刚写入的日程；你勾掉待办时，会删除替它提前提醒的那条日程。</string>
+	<key>NSCalendarsUsageDescription</key>
+	<string>Daycatch 会把你确认过的日程写入「日历」。</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Subaru486desuwa. Based on Daycatch by luckyabner.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Daycatch 用麦克风听你说出的安排，在这台 Mac 上转成文字，不保存声音。</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Daycatch 会把你确认过的待办写入「提醒事项」，撤销时删除刚写入的待办。</string>
+	<key>NSRemindersUsageDescription</key>
+	<string>Daycatch 会把你确认过的待办写入「提醒事项」。</string>
+</dict>
+</plist>

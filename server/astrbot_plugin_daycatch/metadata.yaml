@@ -1,0 +1,5 @@
+name: astrbot_plugin_daycatch
+display_name: Daycatch 提醒
+desc: 把 Mac 上的 Daycatch 同步过来的日程和待办提醒按时发到 QQ
+version: v1.0.0
+author: Subaru486desuwa
