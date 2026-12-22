@@ -7,7 +7,7 @@
 **Turn what you say, and the messages you get, into calendar events and reminders.**<br>
 A macOS menu bar app with four ways in: voice, selection, screenshot, paste. You review first, every item alerts twice, and alerts can reach your QQ.
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-E8462E.svg)](LICENSE)
+[![Upstream: MIT](https://img.shields.io/badge/upstream-MIT-E8462E.svg)](LICENSE) [![Original contributions: MITNC-1.0](https://img.shields.io/badge/original%20contributions-MITNC--1.0-E8462E.svg)](LICENSE-MITNC)
 [![macOS](https://img.shields.io/badge/macOS-26%2B-111111.svg?logo=apple&logoColor=white)](#install)
 [![Swift](https://img.shields.io/badge/Swift-6-F05138.svg?logo=swift&logoColor=white)](#development)
 [![Build](https://img.shields.io/badge/build-make%20%C2%B7%20no%20Xcode-2F6BFF.svg)](#install)
@@ -403,7 +403,7 @@ Issues and pull requests are welcome. For anything larger than a bug fix, please
 
 ## License and credits
 
-- **License:** [MIT](LICENSE). The original work is copyright luckyabner; the refactor and additions are copyright Subaru486desuwa. Keep the copyright and permission notice in the license when redistributing.
+- **License:** Upstream work © luckyabner remains under the original [MIT license](LICENSE). Original contributions by Subaru486desuwa are additionally offered under [MITNC-1.0](LICENSE-MITNC). Permissions already granted under MIT remain in effect. Retain the upstream copyright and MIT notice and observe the applicable terms for the original contributions; see [license scope](LICENSE-SCOPE.md).
 - **Provenance:** Daycatch was originally created by [luckyabner](https://github.com/luckyabner/daycatch). This project retains the original copyright notice, license, and the [design materials](daycatch-design-handoff/DESIGN_SPEC.md) kept with the repository, and maintains the refactored code in its own history. The original project and its [50-second demo video](https://github.com/user-attachments/assets/c9202b5c-1678-42ad-8aa1-f1fb4d82ce3e) show the first version of the product. Thanks to the original author.
 - **Bug reports:** [GitHub Issues](https://github.com/Subaru486desuwa/daycatch/issues). Include your macOS version and the AI provider you use; never paste an API key or real calendar entries.
 - **Screenshots:** the interface pictures in this README are rendered from the app’s own interface code with demo data. The dates count forward from the day they were rendered, and none of it is a real schedule.

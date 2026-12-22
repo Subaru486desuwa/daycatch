@@ -7,7 +7,7 @@
 **把你说的安排、收到的消息，变成日历日程和提醒事项。**<br>
 macOS 菜单栏应用：语音、选中、截图、粘贴四种入口，先确认再写入，每件事提醒两次，还能发到 QQ。
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-E8462E.svg)](LICENSE)
+[![上游许可: MIT](https://img.shields.io/badge/%E4%B8%8A%E6%B8%B8-MIT-E8462E.svg)](LICENSE) [![原创贡献: MITNC-1.0](https://img.shields.io/badge/%E5%8E%9F%E5%88%9B%E8%B4%A1%E7%8C%AE-MITNC--1.0-E8462E.svg)](LICENSE-MITNC)
 [![macOS](https://img.shields.io/badge/macOS-26%2B-111111.svg?logo=apple&logoColor=white)](#安装)
 [![Swift](https://img.shields.io/badge/Swift-6-F05138.svg?logo=swift&logoColor=white)](#开发)
 [![Build](https://img.shields.io/badge/build-make%20%C2%B7%20%E4%B8%8D%E9%9C%80%E8%A6%81%20Xcode-2F6BFF.svg)](#安装)
@@ -400,7 +400,7 @@ server/         到点发 QQ 的 AstrBot 插件和它的测试
 
 ## 许可与致谢
 
-- **许可证：** [MIT](LICENSE)。原始作品的版权归 luckyabner 所有；重构及新增部分的版权归 Subaru486desuwa 所有。再分发时请保留许可证中的版权与许可声明。
+- **许可证：** 上游作品 © luckyabner 继续适用原始 [MIT 许可证](LICENSE)。Subaru486desuwa 的原创贡献另外以 [MITNC-1.0](LICENSE-MITNC) 提供；MIT 已授予的许可继续有效。再分发时请保留上游版权与 MIT 声明，并遵守原创贡献所适用的条件；详见[许可范围](LICENSE-SCOPE.md)。
 - **来源：** Daycatch 最初由 [luckyabner](https://github.com/luckyabner/daycatch) 创建。本项目保留其版权声明、许可证与随仓库保留的[设计素材](daycatch-design-handoff/DESIGN_SPEC.md)，并在独立的历史中维护重构后的代码。原项目及其 50 秒[演示视频](https://github.com/user-attachments/assets/55a921ca-1781-4528-9757-8f4d91cbde88)展示了最初的产品形态。感谢原作者的工作。
 - **问题反馈：** [GitHub Issues](https://github.com/Subaru486desuwa/daycatch/issues)。请附上 macOS 版本和用的 AI 服务商；不要贴 API Key，也不要贴真实的日程内容。
 - **配图：** README 里的界面图是用仓库里的界面代码加演示数据渲染出来的，日期是渲染当天往后推的，不含任何真实日程。
